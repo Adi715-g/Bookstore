@@ -1,0 +1,21 @@
+{
+  "name": "rn-book-shop",
+  "version": "1.0.0",
+  "description": "A full-stack mobile application built using **React Native**, **Express.js**, and **MySQL**. This app provides a simple and smooth user experience for browsing books, registering/logging in, placing orders, and viewing purchase history.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Shreyas107/rn-book-shop.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Shreyas107/rn-book-shop/issues"
+  },
+  "homepage": "https://github.com/Shreyas107/rn-book-shop#readme"
+}
